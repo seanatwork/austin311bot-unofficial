@@ -1,58 +1,58 @@
 {
- "generated": "2026-11-25T20:09:04.570401Z",
+ "generated": "2026-12-01T05:04:52.703215Z",
  "windowDays": 365,
- "totalRecords": 74737,
- "mappedToZip": 74683,
+ "totalRecords": 74217,
+ "mappedToZip": 74163,
  "zipCount": 62,
  "citywide": {
-  "total": 74737,
+  "total": 74217,
   "topIssues": [
    {
     "name": "Parking Violation",
-    "count": 23474,
-    "share": 31.4
+    "count": 23493,
+    "share": 31.7
    },
    {
     "name": "Loose Dog",
-    "count": 7884,
-    "share": 10.5
+    "count": 7744,
+    "share": 10.4
    },
    {
     "name": "Park Maintenance - Grounds",
-    "count": 4517,
+    "count": 4471,
     "share": 6.0
    },
    {
     "name": "Dead Animal",
-    "count": 4319,
-    "share": 5.8
+    "count": 4229,
+    "share": 5.7
    },
    {
     "name": "Obstruction in Right of Way",
-    "count": 3461,
+    "count": 3447,
     "share": 4.6
    },
    {
     "name": "Debris in Street",
-    "count": 3228,
+    "count": 3204,
     "share": 4.3
    },
    {
     "name": "Animal Protection",
-    "count": 3078,
+    "count": 3050,
     "share": 4.1
    },
    {
     "name": "Construction in Right of Way",
-    "count": 2663,
+    "count": 2651,
     "share": 3.6
    }
   ],
   "response": {
-   "count": 73659,
+   "count": 73138,
    "medianDays": 0.6,
    "avgDays": 3.8,
-   "p90Days": 6.8,
+   "p90Days": 6.7,
    "sameDayPct": 64
   },
   "leaderboard": {
@@ -67,10 +67,10 @@
     },
     {
      "name": "Parking Violation",
-     "count": 23445,
+     "count": 23463,
      "medianDays": 0.1,
      "avgDays": 0.2,
-     "p90Days": 0.3,
+     "p90Days": 0.4,
      "sameDayPct": 98
     },
     {
@@ -101,18 +101,18 @@
    "slowest": [
     {
      "name": "Park Comparable",
-     "count": 115,
-     "medianDays": 29.2,
-     "avgDays": 42.0,
+     "count": 112,
+     "medianDays": 31.1,
+     "avgDays": 42.5,
      "p90Days": 102.9,
      "sameDayPct": 10
     },
     {
      "name": "Animal Bite",
-     "count": 2016,
-     "medianDays": 10.7,
-     "avgDays": 14.3,
-     "p90Days": 22.8,
+     "count": 1985,
+     "medianDays": 10.6,
+     "avgDays": 13.8,
+     "p90Days": 22.5,
      "sameDayPct": 9
     },
     {
@@ -125,18 +125,18 @@
     },
     {
      "name": "Vicious Dog",
-     "count": 800,
+     "count": 792,
      "medianDays": 8.2,
-     "avgDays": 15.0,
+     "avgDays": 15.1,
      "p90Days": 26.9,
      "sameDayPct": 10
     },
     {
      "name": "Park Playgrounds",
-     "count": 610,
+     "count": 601,
      "medianDays": 7.5,
-     "avgDays": 16.2,
-     "p90Days": 42.5,
+     "avgDays": 16.0,
+     "p90Days": 41.9,
      "sameDayPct": 9
     }
    ]
@@ -144,7 +144,7 @@
   "worstDay": {
    "date": "2026-01-01",
    "count": 573,
-   "dailyAvg": 204.8,
+   "dailyAvg": 203.3,
    "xDaily": 2.8
   },
   "zips": {
@@ -161,7 +161,7 @@
  "zips": {
   "78704": {
    "area": "South Congress / Zilker",
-   "volume": 6603,
+   "volume": 6567,
    "rank": 1,
    "zipCount": 62,
    "percentile": 0.02,
@@ -169,35 +169,35 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 2853,
-     "share": 43.2
+     "count": 2856,
+     "share": 43.5
     },
     {
      "name": "Park Maintenance - Grounds",
-     "count": 573,
-     "share": 8.7
+     "count": 566,
+     "share": 8.6
     },
     {
-     "name": "Loose Dog",
-     "count": 328,
+     "name": "Obstruction in Right of Way",
+     "count": 326,
      "share": 5.0
     }
    ],
    "response": {
-    "count": 6512,
+    "count": 6476,
     "medianDays": 0.2,
-    "avgDays": 3.6,
-    "p90Days": 5.8,
-    "sameDayPct": 69
+    "avgDays": 3.5,
+    "p90Days": 5.7,
+    "sameDayPct": 70
    },
    "lowlight": {
     "name": "Park Comparable",
-    "medianDays": 31.3
+    "medianDays": 38.7
    },
    "worstDay": {
     "date": "2026-04-11",
     "count": 47,
-    "dailyAvg": 18.1,
+    "dailyAvg": 18.0,
     "xDaily": 2.6
    },
    "setsApart": [
@@ -213,7 +213,7 @@
      "quotient": 1.7,
      "shareZip": 1.4,
      "shareCity": 0.8,
-     "count": 95
+     "count": 93
     }
    ],
    "activity": {
@@ -221,15 +221,15 @@
     "peakHourLabel": "3pm",
     "peakDay": "Sat",
     "weekendPct": 30,
-    "lateNightCount": 2014
+    "lateNightCount": 2004
    },
    "archetype": "OVERACHIEVER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "South Congress / Zilker (78704): 43% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #1 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "South Congress / Zilker (78704): 44% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #1 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78702": {
    "area": "East Austin",
-   "volume": 6208,
+   "volume": 6168,
    "rank": 2,
    "zipCount": 62,
    "percentile": 0.03,
@@ -237,22 +237,22 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 2767,
-     "share": 44.6
+     "count": 2760,
+     "share": 44.7
     },
     {
      "name": "Outdoor Music Venue",
-     "count": 459,
-     "share": 7.4
+     "count": 453,
+     "share": 7.3
     },
     {
      "name": "Loose Dog",
-     "count": 439,
-     "share": 7.1
+     "count": 432,
+     "share": 7.0
     }
    ],
    "response": {
-    "count": 6146,
+    "count": 6106,
     "medianDays": 0.2,
     "avgDays": 2.3,
     "p90Days": 3.7,
@@ -265,16 +265,16 @@
    "worstDay": {
     "date": "2026-09-12",
     "count": 47,
-    "dailyAvg": 17.0,
+    "dailyAvg": 16.9,
     "xDaily": 2.8
    },
    "setsApart": [
     {
      "name": "Outdoor Music Venue",
-     "quotient": 2.5,
-     "shareZip": 7.4,
+     "quotient": 2.4,
+     "shareZip": 7.3,
      "shareCity": 3.0,
-     "count": 459
+     "count": 453
     },
     {
      "name": "Park Building Plumbing",
@@ -289,7 +289,7 @@
     "peakHourLabel": "9pm",
     "peakDay": "Sat",
     "weekendPct": 35,
-    "lateNightCount": 2128
+    "lateNightCount": 2112
    },
    "archetype": "OVERACHIEVER",
    "punchline": "finding parking is a blood sport",
@@ -297,7 +297,7 @@
   },
   "78701": {
    "area": "Downtown",
-   "volume": 5997,
+   "volume": 6001,
    "rank": 3,
    "zipCount": 62,
    "percentile": 0.05,
@@ -305,25 +305,25 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 2813,
-     "share": 46.9
+     "count": 2842,
+     "share": 47.4
     },
     {
      "name": "Outdoor Music Venue",
-     "count": 1188,
-     "share": 19.8
+     "count": 1178,
+     "share": 19.6
     },
     {
      "name": "Loose Dog",
-     "count": 302,
+     "count": 300,
      "share": 5.0
     }
    ],
    "response": {
-    "count": 5905,
-    "medianDays": 0.2,
-    "avgDays": 3.3,
-    "p90Days": 3.3,
+    "count": 5909,
+    "medianDays": 0.1,
+    "avgDays": 3.2,
+    "p90Days": 3.1,
     "sameDayPct": 79
    },
    "lowlight": {
@@ -339,10 +339,10 @@
    "setsApart": [
     {
      "name": "Outdoor Music Venue",
-     "quotient": 6.6,
-     "shareZip": 19.8,
+     "quotient": 6.5,
+     "shareZip": 19.6,
      "shareCity": 3.0,
-     "count": 1188
+     "count": 1178
     },
     {
      "name": "Shared Micromobility",
@@ -353,7 +353,7 @@
     },
     {
      "name": "Bicycle Issue",
-     "quotient": 1.6,
+     "quotient": 1.5,
      "shareZip": 0.9,
      "shareCity": 0.6,
      "count": 53
@@ -364,7 +364,7 @@
     "peakHourLabel": "9pm",
     "peakDay": "Sat",
     "weekendPct": 34,
-    "lateNightCount": 1823
+    "lateNightCount": 1825
    },
    "archetype": "OVERACHIEVER",
    "punchline": "finding parking is a blood sport",
@@ -372,7 +372,7 @@
   },
   "78745": {
    "area": "South Austin",
-   "volume": 4379,
+   "volume": 4347,
    "rank": 4,
    "zipCount": 62,
    "percentile": 0.06,
@@ -380,25 +380,25 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 1102,
+     "count": 1097,
      "share": 25.2
     },
     {
      "name": "Loose Dog",
-     "count": 346,
-     "share": 7.9
+     "count": 337,
+     "share": 7.8
     },
     {
      "name": "Dead Animal",
-     "count": 277,
+     "count": 275,
      "share": 6.3
     }
    ],
    "response": {
-    "count": 4323,
+    "count": 4291,
     "medianDays": 0.7,
     "avgDays": 3.6,
-    "p90Days": 6.8,
+    "p90Days": 6.7,
     "sameDayPct": 63
    },
    "lowlight": {
@@ -408,7 +408,7 @@
    "worstDay": {
     "date": "2026-01-01",
     "count": 44,
-    "dailyAvg": 12.0,
+    "dailyAvg": 11.9,
     "xDaily": 3.7
    },
    "setsApart": [
@@ -445,8 +445,8 @@
     "peakHour": 15,
     "peakHourLabel": "3pm",
     "peakDay": "Tue",
-    "weekendPct": 25,
-    "lateNightCount": 1179
+    "weekendPct": 24,
+    "lateNightCount": 1168
    },
    "archetype": "OVERACHIEVER",
    "punchline": "finding parking is a blood sport",
@@ -454,7 +454,7 @@
   },
   "78744": {
    "area": "78744",
-   "volume": 3609,
+   "volume": 3566,
    "rank": 5,
    "zipCount": 62,
    "percentile": 0.08,
@@ -462,41 +462,41 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 786,
-     "share": 21.8
+     "count": 773,
+     "share": 21.7
     },
     {
      "name": "Parking Violation",
-     "count": 592,
-     "share": 16.4
+     "count": 595,
+     "share": 16.7
     },
     {
      "name": "Dead Animal",
-     "count": 284,
-     "share": 7.9
+     "count": 277,
+     "share": 7.8
     }
    ],
    "response": {
-    "count": 3585,
+    "count": 3542,
     "medianDays": 0.9,
-    "avgDays": 4.4,
-    "p90Days": 7.7,
+    "avgDays": 4.3,
+    "p90Days": 7.2,
     "sameDayPct": 54
    },
    "lowlight": {
     "name": "Park Comparable",
-    "medianDays": 27.3
+    "medianDays": 30.4
    },
    "worstDay": {
     "date": "2026-07-05",
     "count": 32,
-    "dailyAvg": 9.9,
-    "xDaily": 3.2
+    "dailyAvg": 9.8,
+    "xDaily": 3.3
    },
    "setsApart": [
     {
      "name": "Park Building Issue",
-     "quotient": 3.0,
+     "quotient": 3.1,
      "shareZip": 0.9,
      "shareCity": 0.3,
      "count": 33
@@ -504,9 +504,9 @@
     {
      "name": "Loose Dog",
      "quotient": 2.1,
-     "shareZip": 21.8,
-     "shareCity": 10.5,
-     "count": 786
+     "shareZip": 21.7,
+     "shareCity": 10.4,
+     "count": 773
     },
     {
      "name": "Fireworks",
@@ -517,7 +517,7 @@
     },
     {
      "name": "Pothole",
-     "quotient": 1.6,
+     "quotient": 1.7,
      "shareZip": 0.4,
      "shareCity": 0.3,
      "count": 16
@@ -528,7 +528,7 @@
     "peakHourLabel": "3pm",
     "peakDay": "Mon",
     "weekendPct": 22,
-    "lateNightCount": 875
+    "lateNightCount": 867
    },
    "archetype": "OVERACHIEVER",
    "punchline": "the wildlife is undefeated",
@@ -536,7 +536,7 @@
   },
   "78753": {
    "area": "North Austin",
-   "volume": 3301,
+   "volume": 3268,
    "rank": 6,
    "zipCount": 62,
    "percentile": 0.1,
@@ -544,13 +544,13 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 794,
-     "share": 24.1
+     "count": 793,
+     "share": 24.3
     },
     {
      "name": "Loose Dog",
-     "count": 585,
-     "share": 17.7
+     "count": 568,
+     "share": 17.4
     },
     {
      "name": "Obstruction in Right of Way",
@@ -559,10 +559,10 @@
     }
    ],
    "response": {
-    "count": 3265,
+    "count": 3232,
     "medianDays": 0.8,
     "avgDays": 3.9,
-    "p90Days": 7.1,
+    "p90Days": 7.0,
     "sameDayPct": 60
    },
    "lowlight": {
@@ -573,7 +573,7 @@
     "date": "2026-01-01",
     "count": 59,
     "dailyAvg": 9.0,
-    "xDaily": 6.5
+    "xDaily": 6.6
    },
    "setsApart": [
     {
@@ -593,16 +593,16 @@
     {
      "name": "Loose Dog",
      "quotient": 1.7,
-     "shareZip": 17.7,
-     "shareCity": 10.5,
-     "count": 585
+     "shareZip": 17.4,
+     "shareCity": 10.4,
+     "count": 568
     },
     {
      "name": "Channels/Creeks/Drainage",
      "quotient": 1.6,
      "shareZip": 3.8,
      "shareCity": 2.4,
-     "count": 126
+     "count": 124
     }
    ],
    "activity": {
@@ -610,7 +610,7 @@
     "peakHourLabel": "3pm",
     "peakDay": "Tue",
     "weekendPct": 21,
-    "lateNightCount": 820
+    "lateNightCount": 811
    },
    "archetype": "OVERACHIEVER",
    "punchline": "finding parking is a blood sport",
@@ -618,7 +618,7 @@
   },
   "78758": {
    "area": "North Austin",
-   "volume": 3071,
+   "volume": 3041,
    "rank": 7,
    "zipCount": 62,
    "percentile": 0.11,
@@ -627,24 +627,24 @@
     {
      "name": "Parking Violation",
      "count": 907,
-     "share": 29.5
+     "share": 29.8
     },
     {
      "name": "Loose Dog",
-     "count": 471,
-     "share": 15.3
+     "count": 459,
+     "share": 15.1
     },
     {
      "name": "Dead Animal",
-     "count": 226,
-     "share": 7.4
+     "count": 220,
+     "share": 7.2
     }
    ],
    "response": {
-    "count": 3030,
+    "count": 3000,
     "medianDays": 0.7,
-    "avgDays": 3.8,
-    "p90Days": 6.9,
+    "avgDays": 3.7,
+    "p90Days": 6.8,
     "sameDayPct": 60
    },
    "lowlight": {
@@ -654,7 +654,7 @@
    "worstDay": {
     "date": "2026-01-01",
     "count": 36,
-    "dailyAvg": 8.4,
+    "dailyAvg": 8.3,
     "xDaily": 4.3
    },
    "setsApart": [
@@ -682,17 +682,17 @@
     {
      "name": "Animal Care",
      "quotient": 1.6,
-     "shareZip": 4.4,
+     "shareZip": 4.3,
      "shareCity": 2.8,
-     "count": 136
+     "count": 132
     }
    ],
    "activity": {
     "peakHour": 16,
     "peakHourLabel": "4pm",
-    "peakDay": "Wed",
+    "peakDay": "Mon",
     "weekendPct": 23,
-    "lateNightCount": 773
+    "lateNightCount": 759
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -700,7 +700,7 @@
   },
   "78741": {
    "area": "East Riverside",
-   "volume": 3012,
+   "volume": 2973,
    "rank": 8,
    "zipCount": 62,
    "percentile": 0.13,
@@ -708,26 +708,26 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 455,
-     "share": 15.1
+     "count": 457,
+     "share": 15.4
     },
     {
      "name": "Loose Dog",
-     "count": 437,
-     "share": 14.5
+     "count": 417,
+     "share": 14.0
     },
     {
      "name": "Park Maintenance - Grounds",
-     "count": 310,
+     "count": 306,
      "share": 10.3
     }
    ],
    "response": {
-    "count": 2972,
+    "count": 2933,
     "medianDays": 0.9,
-    "avgDays": 4.5,
+    "avgDays": 4.4,
     "p90Days": 8.4,
-    "sameDayPct": 53
+    "sameDayPct": 54
    },
    "lowlight": {
     "name": "Park Playgrounds",
@@ -736,7 +736,7 @@
    "worstDay": {
     "date": "2026-11-10",
     "count": 31,
-    "dailyAvg": 8.3,
+    "dailyAvg": 8.1,
     "xDaily": 3.8
    },
    "setsApart": [
@@ -745,28 +745,28 @@
      "quotient": 1.8,
      "shareZip": 8.4,
      "shareCity": 4.6,
-     "count": 252
+     "count": 251
     },
     {
-     "name": "Animal Care",
+     "name": "Coyote Sighting",
      "quotient": 1.8,
-     "shareZip": 4.9,
-     "shareCity": 2.8,
-     "count": 148
+     "shareZip": 1.0,
+     "shareCity": 0.6,
+     "count": 30
     },
     {
      "name": "Park Maintenance - Grounds",
      "quotient": 1.7,
      "shareZip": 10.3,
      "shareCity": 6.0,
-     "count": 310
+     "count": 306
     },
     {
-     "name": "Flooding",
+     "name": "Animal Care",
      "quotient": 1.7,
-     "shareZip": 0.4,
-     "shareCity": 0.2,
-     "count": 11
+     "shareZip": 4.8,
+     "shareCity": 2.8,
+     "count": 143
     }
    ],
    "activity": {
@@ -774,7 +774,7 @@
     "peakHourLabel": "4pm",
     "peakDay": "Tue",
     "weekendPct": 24,
-    "lateNightCount": 715
+    "lateNightCount": 702
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -782,7 +782,7 @@
   },
   "78703": {
    "area": "West Austin",
-   "volume": 2712,
+   "volume": 2699,
    "rank": 9,
    "zipCount": 62,
    "percentile": 0.15,
@@ -790,22 +790,22 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 1131,
-     "share": 41.7
+     "count": 1128,
+     "share": 41.8
     },
     {
      "name": "Park Maintenance - Grounds",
-     "count": 316,
+     "count": 315,
      "share": 11.7
     },
     {
      "name": "Dead Animal",
-     "count": 134,
+     "count": 131,
      "share": 4.9
     }
    ],
    "response": {
-    "count": 2654,
+    "count": 2641,
     "medianDays": 0.2,
     "avgDays": 4.9,
     "p90Days": 8.6,
@@ -848,7 +848,7 @@
      "quotient": 1.9,
      "shareZip": 11.7,
      "shareCity": 6.0,
-     "count": 316
+     "count": 315
     }
    ],
    "activity": {
@@ -856,7 +856,7 @@
     "peakHourLabel": "5pm",
     "peakDay": "Fri",
     "weekendPct": 25,
-    "lateNightCount": 656
+    "lateNightCount": 657
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -864,7 +864,7 @@
   },
   "78723": {
    "area": "Mueller",
-   "volume": 2516,
+   "volume": 2499,
    "rank": 10,
    "zipCount": 62,
    "percentile": 0.16,
@@ -872,13 +872,13 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 551,
-     "share": 21.9
+     "count": 549,
+     "share": 22.0
     },
     {
      "name": "Loose Dog",
-     "count": 329,
-     "share": 13.1
+     "count": 323,
+     "share": 12.9
     },
     {
      "name": "Dead Animal",
@@ -887,10 +887,10 @@
     }
    ],
    "response": {
-    "count": 2461,
+    "count": 2444,
     "medianDays": 0.7,
     "avgDays": 4.5,
-    "p90Days": 7.7,
+    "p90Days": 7.6,
     "sameDayPct": 59
    },
    "lowlight": {
@@ -900,7 +900,7 @@
    "worstDay": {
     "date": "2026-01-01",
     "count": 27,
-    "dailyAvg": 6.9,
+    "dailyAvg": 6.8,
     "xDaily": 3.9
    },
    "setsApart": [
@@ -913,10 +913,10 @@
     },
     {
      "name": "Park Playgrounds",
-     "quotient": 2.4,
-     "shareZip": 2.0,
+     "quotient": 2.3,
+     "shareZip": 1.9,
      "shareCity": 0.8,
-     "count": 50
+     "count": 48
     },
     {
      "name": "Park Building Plumbing",
@@ -937,8 +937,8 @@
     "peakHour": 15,
     "peakHourLabel": "3pm",
     "peakDay": "Thu",
-    "weekendPct": 23,
-    "lateNightCount": 574
+    "weekendPct": 22,
+    "lateNightCount": 568
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -946,7 +946,7 @@
   },
   "78705": {
    "area": "West Campus",
-   "volume": 2475,
+   "volume": 2455,
    "rank": 11,
    "zipCount": 62,
    "percentile": 0.18,
@@ -954,25 +954,25 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 1244,
+     "count": 1236,
      "share": 50.3
     },
     {
      "name": "Park Maintenance - Grounds",
-     "count": 213,
-     "share": 8.6
+     "count": 206,
+     "share": 8.4
     },
     {
      "name": "Obstruction in Right of Way",
      "count": 162,
-     "share": 6.5
+     "share": 6.6
     }
    ],
    "response": {
-    "count": 2437,
+    "count": 2417,
     "medianDays": 0.1,
-    "avgDays": 3.7,
-    "p90Days": 4.1,
+    "avgDays": 3.6,
+    "p90Days": 4.0,
     "sameDayPct": 78
    },
    "lowlight": {
@@ -982,8 +982,8 @@
    "worstDay": {
     "date": "2026-08-28",
     "count": 24,
-    "dailyAvg": 6.8,
-    "xDaily": 3.5
+    "dailyAvg": 6.7,
+    "xDaily": 3.6
    },
    "setsApart": [
     {
@@ -995,7 +995,7 @@
     },
     {
      "name": "Park Building Issue",
-     "quotient": 2.5,
+     "quotient": 2.6,
      "shareZip": 0.8,
      "shareCity": 0.3,
      "count": 19
@@ -1005,14 +1005,14 @@
      "quotient": 2.0,
      "shareZip": 5.9,
      "shareCity": 3.0,
-     "count": 147
+     "count": 146
     },
     {
      "name": "Parking Violation",
      "quotient": 1.6,
      "shareZip": 50.3,
-     "shareCity": 31.4,
-     "count": 1244
+     "shareCity": 31.7,
+     "count": 1236
     }
    ],
    "activity": {
@@ -1020,7 +1020,7 @@
     "peakHourLabel": "1pm",
     "peakDay": "Fri",
     "weekendPct": 22,
-    "lateNightCount": 589
+    "lateNightCount": 581
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -1028,7 +1028,7 @@
   },
   "78748": {
    "area": "South Austin",
-   "volume": 2214,
+   "volume": 2199,
    "rank": 12,
    "zipCount": 62,
    "percentile": 0.19,
@@ -1036,35 +1036,35 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 366,
-     "share": 16.5
+     "count": 367,
+     "share": 16.7
     },
     {
      "name": "Loose Dog",
-     "count": 236,
-     "share": 10.7
+     "count": 232,
+     "share": 10.6
     },
     {
      "name": "Dead Animal",
-     "count": 230,
-     "share": 10.4
+     "count": 226,
+     "share": 10.3
     }
    ],
    "response": {
-    "count": 2187,
+    "count": 2172,
     "medianDays": 0.8,
-    "avgDays": 4.0,
+    "avgDays": 3.9,
     "p90Days": 8.9,
-    "sameDayPct": 59
+    "sameDayPct": 60
    },
    "lowlight": {
     "name": "Park Playgrounds",
-    "medianDays": 15.7
+    "medianDays": 11.7
    },
    "worstDay": {
     "date": "2026-01-01",
     "count": 31,
-    "dailyAvg": 6.1,
+    "dailyAvg": 6.0,
     "xDaily": 5.1
    },
    "setsApart": [
@@ -1102,15 +1102,15 @@
     "peakHourLabel": "4pm",
     "peakDay": "Thu",
     "weekendPct": 22,
-    "lateNightCount": 574
+    "lateNightCount": 569
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
-   "shareText": "South Austin (78748): 16% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #12 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "South Austin (78748): 17% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #12 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78751": {
    "area": "Hyde Park",
-   "volume": 2191,
+   "volume": 2173,
    "rank": 13,
    "zipCount": 62,
    "percentile": 0.21,
@@ -1118,30 +1118,30 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 1122,
-     "share": 51.2
+     "count": 1118,
+     "share": 51.4
     },
     {
      "name": "Obstruction in Right of Way",
-     "count": 155,
+     "count": 154,
      "share": 7.1
     },
     {
      "name": "Debris in Street",
-     "count": 105,
-     "share": 4.8
+     "count": 102,
+     "share": 4.7
     }
    ],
    "response": {
-    "count": 2148,
+    "count": 2130,
     "medianDays": 0.2,
-    "avgDays": 2.5,
+    "avgDays": 2.4,
     "p90Days": 3.8,
     "sameDayPct": 76
    },
    "lowlight": {
     "name": "Graffiti",
-    "medianDays": 66.4
+    "medianDays": 62.9
    },
    "worstDay": {
     "date": "2026-05-09",
@@ -1184,7 +1184,7 @@
     "peakHourLabel": "12am",
     "peakDay": "Sat",
     "weekendPct": 30,
-    "lateNightCount": 837
+    "lateNightCount": 835
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -1192,7 +1192,7 @@
   },
   "78757": {
    "area": "North Shoal Creek",
-   "volume": 1965,
+   "volume": 1964,
    "rank": 14,
    "zipCount": 62,
    "percentile": 0.23,
@@ -1200,8 +1200,8 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 549,
-     "share": 27.9
+     "count": 555,
+     "share": 28.3
     },
     {
      "name": "Debris in Street",
@@ -1215,7 +1215,7 @@
     }
    ],
    "response": {
-    "count": 1939,
+    "count": 1938,
     "medianDays": 0.6,
     "avgDays": 3.1,
     "p90Days": 6.9,
@@ -1265,8 +1265,8 @@
     "peakHour": 14,
     "peakHourLabel": "2pm",
     "peakDay": "Fri",
-    "weekendPct": 22,
-    "lateNightCount": 497
+    "weekendPct": 23,
+    "lateNightCount": 494
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -1274,7 +1274,7 @@
   },
   "78759": {
    "area": "Arboretum",
-   "volume": 1902,
+   "volume": 1883,
    "rank": 15,
    "zipCount": 62,
    "percentile": 0.24,
@@ -1283,25 +1283,25 @@
     {
      "name": "Parking Violation",
      "count": 462,
-     "share": 24.3
+     "share": 24.5
     },
     {
      "name": "Dead Animal",
-     "count": 369,
-     "share": 19.4
+     "count": 356,
+     "share": 18.9
     },
     {
-     "name": "Loose Dog",
-     "count": 103,
+     "name": "Debris in Street",
+     "count": 102,
      "share": 5.4
     }
    ],
    "response": {
-    "count": 1874,
-    "medianDays": 0.6,
+    "count": 1855,
+    "medianDays": 0.5,
     "avgDays": 3.4,
     "p90Days": 5.9,
-    "sameDayPct": 68
+    "sameDayPct": 69
    },
    "lowlight": {
     "name": "New Sign Request",
@@ -1311,20 +1311,20 @@
     "date": "2026-08-27",
     "count": 24,
     "dailyAvg": 5.2,
-    "xDaily": 4.6
+    "xDaily": 4.7
    },
    "setsApart": [
     {
      "name": "Dead Animal",
-     "quotient": 3.4,
-     "shareZip": 19.4,
-     "shareCity": 5.8,
-     "count": 369
+     "quotient": 3.3,
+     "shareZip": 18.9,
+     "shareCity": 5.7,
+     "count": 356
     },
     {
      "name": "Injured / Sick Animal",
      "quotient": 2.3,
-     "shareZip": 0.9,
+     "shareZip": 1.0,
      "shareCity": 0.4,
      "count": 18
     },
@@ -1348,7 +1348,7 @@
     "peakHourLabel": "4pm",
     "peakDay": "Thu",
     "weekendPct": 21,
-    "lateNightCount": 416
+    "lateNightCount": 411
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -1356,7 +1356,7 @@
   },
   "78754": {
    "area": "Northeast Austin",
-   "volume": 1857,
+   "volume": 1859,
    "rank": 16,
    "zipCount": 62,
    "percentile": 0.26,
@@ -1364,25 +1364,25 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 767,
-     "share": 41.3
+     "count": 780,
+     "share": 42.0
     },
     {
      "name": "Animal Protection",
-     "count": 195,
-     "share": 10.5
+     "count": 192,
+     "share": 10.3
     },
     {
      "name": "Loose Dog",
-     "count": 175,
-     "share": 9.4
+     "count": 172,
+     "share": 9.3
     }
    ],
    "response": {
-    "count": 1831,
+    "count": 1833,
     "medianDays": 0.3,
     "avgDays": 3.3,
-    "p90Days": 5.7,
+    "p90Days": 5.6,
     "sameDayPct": 65
    },
    "lowlight": {
@@ -1397,25 +1397,25 @@
    },
    "setsApart": [
     {
+     "name": "Animal Protection",
+     "quotient": 2.5,
+     "shareZip": 10.3,
+     "shareCity": 4.1,
+     "count": 192
+    },
+    {
      "name": "Bicycle Issue",
-     "quotient": 2.6,
+     "quotient": 2.5,
      "shareZip": 1.5,
      "shareCity": 0.6,
      "count": 27
     },
     {
-     "name": "Animal Protection",
-     "quotient": 2.5,
-     "shareZip": 10.5,
-     "shareCity": 4.1,
-     "count": 195
-    },
-    {
      "name": "Animal Bite",
      "quotient": 2.2,
-     "shareZip": 6.0,
+     "shareZip": 5.9,
      "shareCity": 2.7,
-     "count": 112
+     "count": 110
     }
    ],
    "activity": {
@@ -1423,15 +1423,15 @@
     "peakHourLabel": "4pm",
     "peakDay": "Fri",
     "weekendPct": 26,
-    "lateNightCount": 460
+    "lateNightCount": 461
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
-   "shareText": "Northeast Austin (78754): 41% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #16 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "Northeast Austin (78754): 42% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #16 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78749": {
    "area": "78749",
-   "volume": 1725,
+   "volume": 1708,
    "rank": 17,
    "zipCount": 62,
    "percentile": 0.27,
@@ -1439,26 +1439,26 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 665,
-     "share": 38.6
+     "count": 663,
+     "share": 38.8
     },
     {
      "name": "Dead Animal",
-     "count": 118,
-     "share": 6.8
+     "count": 114,
+     "share": 6.7
     },
     {
      "name": "Park Maintenance - Grounds",
-     "count": 90,
-     "share": 5.2
+     "count": 87,
+     "share": 5.1
     }
    ],
    "response": {
-    "count": 1696,
+    "count": 1679,
     "medianDays": 0.3,
     "avgDays": 3.4,
     "p90Days": 6.0,
-    "sameDayPct": 69
+    "sameDayPct": 70
    },
    "lowlight": {
     "name": "Park Building Plumbing",
@@ -1468,7 +1468,7 @@
     "date": "2026-06-03",
     "count": 20,
     "dailyAvg": 4.7,
-    "xDaily": 4.2
+    "xDaily": 4.3
    },
    "setsApart": [
     {
@@ -1487,10 +1487,10 @@
     },
     {
      "name": "Water Conservation Violation",
-     "quotient": 2.6,
+     "quotient": 2.5,
      "shareZip": 3.4,
      "shareCity": 1.3,
-     "count": 59
+     "count": 58
     },
     {
      "name": "Bicycle Issue",
@@ -1505,7 +1505,7 @@
     "peakHourLabel": "1am",
     "peakDay": "Wed",
     "weekendPct": 23,
-    "lateNightCount": 532
+    "lateNightCount": 527
    },
    "archetype": "KEEN EYE",
    "punchline": "finding parking is a blood sport",
@@ -1513,7 +1513,7 @@
   },
   "78721": {
    "area": "East Austin",
-   "volume": 1660,
+   "volume": 1645,
    "rank": 18,
    "zipCount": 62,
    "percentile": 0.29,
@@ -1521,25 +1521,25 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 332,
-     "share": 20.0
+     "count": 328,
+     "share": 19.9
     },
     {
      "name": "Parking Violation",
      "count": 290,
-     "share": 17.5
+     "share": 17.6
     },
     {
      "name": "Park Maintenance - Grounds",
-     "count": 171,
-     "share": 10.3
+     "count": 168,
+     "share": 10.2
     }
    ],
    "response": {
-    "count": 1638,
+    "count": 1623,
     "medianDays": 0.9,
     "avgDays": 4.9,
-    "p90Days": 10.1,
+    "p90Days": 10.0,
     "sameDayPct": 52
    },
    "lowlight": {
@@ -1554,9 +1554,16 @@
    },
    "setsApart": [
     {
+     "name": "Park Building Issue",
+     "quotient": 2.1,
+     "shareZip": 0.6,
+     "shareCity": 0.3,
+     "count": 10
+    },
+    {
      "name": "Animal Care",
      "quotient": 2.0,
-     "shareZip": 5.5,
+     "shareZip": 5.6,
      "shareCity": 2.8,
      "count": 92
     },
@@ -1568,18 +1575,11 @@
      "count": 12
     },
     {
-     "name": "Park Building Issue",
-     "quotient": 2.0,
-     "shareZip": 0.6,
-     "shareCity": 0.3,
-     "count": 10
-    },
-    {
      "name": "Loose Dog",
      "quotient": 1.9,
-     "shareZip": 20.0,
-     "shareCity": 10.5,
-     "count": 332
+     "shareZip": 19.9,
+     "shareCity": 10.4,
+     "count": 328
     }
    ],
    "activity": {
@@ -1587,7 +1587,7 @@
     "peakHourLabel": "2pm",
     "peakDay": "Mon",
     "weekendPct": 23,
-    "lateNightCount": 416
+    "lateNightCount": 413
    },
    "archetype": "KEEN EYE",
    "punchline": "the wildlife is undefeated",
@@ -1595,7 +1595,7 @@
   },
   "78752": {
    "area": "North Loop",
-   "volume": 1644,
+   "volume": 1637,
    "rank": 19,
    "zipCount": 62,
    "percentile": 0.31,
@@ -1603,12 +1603,12 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 534,
-     "share": 32.5
+     "count": 535,
+     "share": 32.7
     },
     {
      "name": "Loose Dog",
-     "count": 218,
+     "count": 217,
      "share": 13.3
     },
     {
@@ -1618,7 +1618,7 @@
     }
    ],
    "response": {
-    "count": 1620,
+    "count": 1613,
     "medianDays": 0.6,
     "avgDays": 3.4,
     "p90Days": 6.6,
@@ -1669,15 +1669,15 @@
     "peakHourLabel": "4pm",
     "peakDay": "Thu",
     "weekendPct": 26,
-    "lateNightCount": 399
+    "lateNightCount": 401
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "North Loop (78752): 32% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #19 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "North Loop (78752): 33% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #19 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78724": {
    "area": "78724",
-   "volume": 1592,
+   "volume": 1587,
    "rank": 20,
    "zipCount": 62,
    "percentile": 0.32,
@@ -1685,22 +1685,22 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 454,
+     "count": 452,
      "share": 28.5
     },
     {
      "name": "Parking Violation",
-     "count": 265,
-     "share": 16.6
+     "count": 267,
+     "share": 16.8
     },
     {
      "name": "Animal Protection",
-     "count": 118,
-     "share": 7.4
+     "count": 116,
+     "share": 7.3
     }
    ],
    "response": {
-    "count": 1572,
+    "count": 1567,
     "medianDays": 1.0,
     "avgDays": 5.1,
     "p90Days": 8.7,
@@ -1713,23 +1713,23 @@
    "worstDay": {
     "date": "2026-11-20",
     "count": 17,
-    "dailyAvg": 4.4,
+    "dailyAvg": 4.3,
     "xDaily": 3.9
    },
    "setsApart": [
     {
      "name": "Loose Animal",
-     "quotient": 3.0,
-     "shareZip": 1.7,
+     "quotient": 2.9,
+     "shareZip": 1.6,
      "shareCity": 0.6,
-     "count": 27
+     "count": 26
     },
     {
      "name": "Loose Dog",
      "quotient": 2.7,
      "shareZip": 28.5,
-     "shareCity": 10.5,
-     "count": 454
+     "shareCity": 10.4,
+     "count": 452
     },
     {
      "name": "Injured / Sick Animal",
@@ -1741,9 +1741,9 @@
     {
      "name": "Animal Protection",
      "quotient": 1.8,
-     "shareZip": 7.4,
+     "shareZip": 7.3,
      "shareCity": 4.1,
-     "count": 118
+     "count": 116
     }
    ],
    "activity": {
@@ -1751,7 +1751,7 @@
     "peakHourLabel": "1pm",
     "peakDay": "Mon",
     "weekendPct": 21,
-    "lateNightCount": 417
+    "lateNightCount": 414
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "the wildlife is undefeated",
@@ -1759,7 +1759,7 @@
   },
   "78731": {
    "area": "Allandale",
-   "volume": 1489,
+   "volume": 1467,
    "rank": 21,
    "zipCount": 62,
    "percentile": 0.34,
@@ -1767,41 +1767,41 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 398,
-     "share": 26.7
+     "count": 393,
+     "share": 26.8
     },
     {
      "name": "Dead Animal",
-     "count": 239,
-     "share": 16.1
+     "count": 233,
+     "share": 15.9
     },
     {
      "name": "Construction in Right of Way",
-     "count": 105,
+     "count": 104,
      "share": 7.1
     }
    ],
    "response": {
-    "count": 1476,
-    "medianDays": 0.5,
+    "count": 1454,
+    "medianDays": 0.4,
     "avgDays": 3.4,
-    "p90Days": 5.1,
+    "p90Days": 5.0,
     "sameDayPct": 70
    },
    "lowlight": {
     "name": "Park Comparable",
-    "medianDays": 23.0
+    "medianDays": 27.2
    },
    "worstDay": {
     "date": "2026-11-02",
     "count": 18,
-    "dailyAvg": 4.1,
-    "xDaily": 4.4
+    "dailyAvg": 4.0,
+    "xDaily": 4.5
    },
    "setsApart": [
     {
      "name": "Coyote Sighting",
-     "quotient": 3.5,
+     "quotient": 3.6,
      "shareZip": 2.0,
      "shareCity": 0.6,
      "count": 30
@@ -1809,9 +1809,16 @@
     {
      "name": "Dead Animal",
      "quotient": 2.8,
-     "shareZip": 16.1,
-     "shareCity": 5.8,
-     "count": 239
+     "shareZip": 15.9,
+     "shareCity": 5.7,
+     "count": 233
+    },
+    {
+     "name": "Flooding",
+     "quotient": 2.6,
+     "shareZip": 0.5,
+     "shareCity": 0.2,
+     "count": 8
     },
     {
      "name": "Tree in ROW",
@@ -1819,21 +1826,14 @@
      "shareZip": 0.6,
      "shareCity": 0.2,
      "count": 9
-    },
-    {
-     "name": "Flooding",
-     "quotient": 2.5,
-     "shareZip": 0.5,
-     "shareCity": 0.2,
-     "count": 8
     }
    ],
    "activity": {
     "peakHour": 15,
     "peakHourLabel": "3pm",
-    "peakDay": "Wed",
+    "peakDay": "Mon",
     "weekendPct": 21,
-    "lateNightCount": 326
+    "lateNightCount": 321
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -1841,7 +1841,7 @@
   },
   "78747": {
    "area": "78747",
-   "volume": 1376,
+   "volume": 1358,
    "rank": 22,
    "zipCount": 62,
    "percentile": 0.35,
@@ -1849,26 +1849,26 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 568,
-     "share": 41.3
+     "count": 565,
+     "share": 41.6
     },
     {
      "name": "Loose Dog",
-     "count": 152,
-     "share": 11.0
+     "count": 146,
+     "share": 10.8
     },
     {
      "name": "Dead Animal",
-     "count": 120,
-     "share": 8.7
+     "count": 114,
+     "share": 8.4
     }
    ],
    "response": {
-    "count": 1368,
+    "count": 1350,
     "medianDays": 0.3,
     "avgDays": 3.2,
     "p90Days": 6.0,
-    "sameDayPct": 67
+    "sameDayPct": 68
    },
    "lowlight": {
     "name": "Graffiti",
@@ -1877,37 +1877,37 @@
    "worstDay": {
     "date": "2026-08-25",
     "count": 23,
-    "dailyAvg": 3.8,
-    "xDaily": 6.1
+    "dailyAvg": 3.7,
+    "xDaily": 6.2
    },
    "setsApart": [
     {
-     "name": "Animal Care",
-     "quotient": 2.1,
-     "shareZip": 5.8,
-     "shareCity": 2.8,
-     "count": 80
-    },
-    {
      "name": "Loose Animal",
-     "quotient": 2.0,
+     "quotient": 2.1,
      "shareZip": 1.2,
      "shareCity": 0.6,
      "count": 16
     },
     {
+     "name": "Animal Care",
+     "quotient": 2.1,
+     "shareZip": 5.9,
+     "shareCity": 2.8,
+     "count": 80
+    },
+    {
      "name": "Fireworks",
      "quotient": 1.9,
-     "shareZip": 2.0,
+     "shareZip": 2.1,
      "shareCity": 1.1,
      "count": 28
     },
     {
-     "name": "Vicious Dog",
-     "quotient": 1.8,
-     "shareZip": 2.0,
-     "shareCity": 1.1,
-     "count": 27
+     "name": "Animal Bite",
+     "quotient": 1.7,
+     "shareZip": 4.5,
+     "shareCity": 2.7,
+     "count": 61
     }
    ],
    "activity": {
@@ -1919,11 +1919,11 @@
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "78747 (78747): 41% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #22 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78747 (78747): 42% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #22 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78746": {
    "area": "78746",
-   "volume": 1020,
+   "volume": 1017,
    "rank": 23,
    "zipCount": 62,
    "percentile": 0.37,
@@ -1931,13 +1931,13 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 229,
-     "share": 22.5
+     "count": 230,
+     "share": 22.6
     },
     {
      "name": "Park Maintenance - Grounds",
      "count": 128,
-     "share": 12.5
+     "share": 12.6
     },
     {
      "name": "Loose Dog",
@@ -1946,10 +1946,10 @@
     }
    ],
    "response": {
-    "count": 1005,
+    "count": 1002,
     "medianDays": 0.9,
     "avgDays": 6.6,
-    "p90Days": 12.3,
+    "p90Days": 12.1,
     "sameDayPct": 51
    },
    "lowlight": {
@@ -1979,7 +1979,7 @@
     },
     {
      "name": "Park Building Issue",
-     "quotient": 4.2,
+     "quotient": 4.3,
      "shareZip": 1.3,
      "shareCity": 0.3,
      "count": 13
@@ -1995,17 +1995,17 @@
    "activity": {
     "peakHour": 16,
     "peakHourLabel": "4pm",
-    "peakDay": "Wed",
-    "weekendPct": 23,
-    "lateNightCount": 216
+    "peakDay": "Tue",
+    "weekendPct": 24,
+    "lateNightCount": 217
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "78746 (78746): 22% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #23 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78746 (78746): 23% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #23 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78722": {
    "area": "North University",
-   "volume": 976,
+   "volume": 968,
    "rank": 24,
    "zipCount": 62,
    "percentile": 0.39,
@@ -2013,26 +2013,26 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 320,
-     "share": 32.8
+     "count": 317,
+     "share": 32.7
     },
     {
      "name": "Loose Dog",
-     "count": 73,
-     "share": 7.5
+     "count": 71,
+     "share": 7.3
     },
     {
      "name": "Park Maintenance - Grounds",
-     "count": 71,
-     "share": 7.3
+     "count": 69,
+     "share": 7.1
     }
    ],
    "response": {
-    "count": 958,
-    "medianDays": 0.6,
-    "avgDays": 5.1,
+    "count": 950,
+    "medianDays": 0.5,
+    "avgDays": 4.8,
     "p90Days": 9.1,
-    "sameDayPct": 65
+    "sameDayPct": 66
    },
    "lowlight": {
     "name": "Graffiti",
@@ -2046,18 +2046,18 @@
    },
    "setsApart": [
     {
-     "name": "Bicycle Issue",
-     "quotient": 3.1,
-     "shareZip": 1.7,
-     "shareCity": 0.6,
-     "count": 17
-    },
-    {
      "name": "Park Building Issue",
-     "quotient": 3.0,
+     "quotient": 3.1,
      "shareZip": 0.9,
      "shareCity": 0.3,
      "count": 9
+    },
+    {
+     "name": "Bicycle Issue",
+     "quotient": 3.1,
+     "shareZip": 1.8,
+     "shareCity": 0.6,
+     "count": 17
     },
     {
      "name": "Shared Micromobility",
@@ -2069,7 +2069,7 @@
     {
      "name": "Park Playgrounds",
      "quotient": 2.3,
-     "shareZip": 1.9,
+     "shareZip": 2.0,
      "shareCity": 0.8,
      "count": 19
     }
@@ -2079,7 +2079,7 @@
     "peakHourLabel": "2pm",
     "peakDay": "Wed",
     "weekendPct": 25,
-    "lateNightCount": 228
+    "lateNightCount": 226
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -2087,7 +2087,7 @@
   },
   "78727": {
    "area": "78727",
-   "volume": 973,
+   "volume": 967,
    "rank": 25,
    "zipCount": 62,
    "percentile": 0.4,
@@ -2095,13 +2095,13 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 194,
-     "share": 19.9
+     "count": 195,
+     "share": 20.2
     },
     {
      "name": "Dead Animal",
-     "count": 105,
-     "share": 10.8
+     "count": 102,
+     "share": 10.5
     },
     {
      "name": "Loose Dog",
@@ -2110,10 +2110,10 @@
     }
    ],
    "response": {
-    "count": 960,
+    "count": 954,
     "medianDays": 0.7,
-    "avgDays": 4.0,
-    "p90Days": 7.5,
+    "avgDays": 3.9,
+    "p90Days": 7.3,
     "sameDayPct": 62
    },
    "lowlight": {
@@ -2123,7 +2123,7 @@
    "worstDay": {
     "date": "2026-05-21",
     "count": 10,
-    "dailyAvg": 2.7,
+    "dailyAvg": 2.6,
     "xDaily": 3.8
    },
    "setsApart": [
@@ -2144,9 +2144,9 @@
     {
      "name": "Animal Care",
      "quotient": 2.2,
-     "shareZip": 6.1,
+     "shareZip": 6.0,
      "shareCity": 2.8,
-     "count": 59
+     "count": 58
     },
     {
      "name": "Loose Animal",
@@ -2161,7 +2161,7 @@
     "peakHourLabel": "3pm",
     "peakDay": "Mon",
     "weekendPct": 19,
-    "lateNightCount": 232
+    "lateNightCount": 230
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -2169,7 +2169,7 @@
   },
   "78617": {
    "area": "78617",
-   "volume": 972,
+   "volume": 959,
    "rank": 26,
    "zipCount": 62,
    "percentile": 0.42,
@@ -2177,26 +2177,26 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 373,
-     "share": 38.4
+     "count": 365,
+     "share": 38.1
     },
     {
      "name": "Parking Violation",
-     "count": 121,
-     "share": 12.4
+     "count": 124,
+     "share": 12.9
     },
     {
      "name": "Animal Protection",
-     "count": 99,
-     "share": 10.2
+     "count": 96,
+     "share": 10.0
     }
    ],
    "response": {
-    "count": 966,
+    "count": 952,
     "medianDays": 1.0,
-    "avgDays": 6.4,
-    "p90Days": 9.0,
-    "sameDayPct": 46
+    "avgDays": 5.9,
+    "p90Days": 8.9,
+    "sameDayPct": 47
    },
    "lowlight": {
     "name": "Vicious Dog",
@@ -2205,7 +2205,7 @@
    "worstDay": {
     "date": "2026-11-10",
     "count": 14,
-    "dailyAvg": 2.7,
+    "dailyAvg": 2.6,
     "xDaily": 5.3
    },
    "setsApart": [
@@ -2226,9 +2226,9 @@
     {
      "name": "Loose Dog",
      "quotient": 3.6,
-     "shareZip": 38.4,
-     "shareCity": 10.5,
-     "count": 373
+     "shareZip": 38.1,
+     "shareCity": 10.4,
+     "count": 365
     },
     {
      "name": "Vicious Dog",
@@ -2242,8 +2242,8 @@
     "peakHour": 17,
     "peakHourLabel": "5pm",
     "peakDay": "Wed",
-    "weekendPct": 22,
-    "lateNightCount": 211
+    "weekendPct": 21,
+    "lateNightCount": 212
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "the wildlife is undefeated",
@@ -2251,7 +2251,7 @@
   },
   "78750": {
    "area": "78750",
-   "volume": 841,
+   "volume": 836,
    "rank": 27,
    "zipCount": 62,
    "percentile": 0.44,
@@ -2259,22 +2259,22 @@
    "topIssues": [
     {
      "name": "Dead Animal",
-     "count": 137,
+     "count": 136,
      "share": 16.3
     },
     {
      "name": "Parking Violation",
      "count": 107,
-     "share": 12.7
+     "share": 12.8
     },
     {
      "name": "Debris in Street",
-     "count": 67,
-     "share": 8.0
+     "count": 66,
+     "share": 7.9
     }
    ],
    "response": {
-    "count": 831,
+    "count": 826,
     "medianDays": 0.9,
     "avgDays": 4.5,
     "p90Days": 9.3,
@@ -2294,16 +2294,16 @@
     {
      "name": "Coyote Sighting",
      "quotient": 4.8,
-     "shareZip": 2.7,
+     "shareZip": 2.8,
      "shareCity": 0.6,
      "count": 23
     },
     {
      "name": "Dead Animal",
-     "quotient": 2.8,
+     "quotient": 2.9,
      "shareZip": 16.3,
-     "shareCity": 5.8,
-     "count": 137
+     "shareCity": 5.7,
+     "count": 136
     },
     {
      "name": "Fireworks",
@@ -2314,18 +2314,18 @@
     },
     {
      "name": "Animal Bite",
-     "quotient": 2.1,
-     "shareZip": 5.6,
+     "quotient": 2.0,
+     "shareZip": 5.5,
      "shareCity": 2.7,
-     "count": 47
+     "count": 46
     }
    ],
    "activity": {
     "peakHour": 15,
     "peakHourLabel": "3pm",
     "peakDay": "Fri",
-    "weekendPct": 22,
-    "lateNightCount": 203
+    "weekendPct": 21,
+    "lateNightCount": 201
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "the wildlife is undefeated",
@@ -2333,7 +2333,7 @@
   },
   "78756": {
    "area": "Crestview",
-   "volume": 771,
+   "volume": 767,
    "rank": 28,
    "zipCount": 62,
    "percentile": 0.45,
@@ -2341,13 +2341,13 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 260,
-     "share": 33.7
+     "count": 259,
+     "share": 33.8
     },
     {
      "name": "Obstruction in Right of Way",
      "count": 52,
-     "share": 6.7
+     "share": 6.8
     },
     {
      "name": "Construction in Right of Way",
@@ -2356,7 +2356,7 @@
     }
    ],
    "response": {
-    "count": 754,
+    "count": 750,
     "medianDays": 0.4,
     "avgDays": 3.0,
     "p90Days": 5.1,
@@ -2375,7 +2375,7 @@
    "setsApart": [
     {
      "name": "Park Building Issue",
-     "quotient": 4.3,
+     "quotient": 4.4,
      "shareZip": 1.3,
      "shareCity": 0.3,
      "count": 10
@@ -2407,7 +2407,7 @@
     "peakHourLabel": "2pm",
     "peakDay": "Tue",
     "weekendPct": 21,
-    "lateNightCount": 178
+    "lateNightCount": 177
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -2415,7 +2415,7 @@
   },
   "78660": {
    "area": "Pflugerville",
-   "volume": 752,
+   "volume": 744,
    "rank": 29,
    "zipCount": 62,
    "percentile": 0.47,
@@ -2423,25 +2423,25 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 222,
-     "share": 29.5
+     "count": 220,
+     "share": 29.6
     },
     {
      "name": "Loose Dog",
-     "count": 195,
-     "share": 25.9
+     "count": 194,
+     "share": 26.1
     },
     {
      "name": "Animal Protection",
      "count": 73,
-     "share": 9.7
+     "share": 9.8
     }
    ],
    "response": {
-    "count": 747,
+    "count": 739,
     "medianDays": 0.9,
     "avgDays": 3.4,
-    "p90Days": 7.3,
+    "p90Days": 7.1,
     "sameDayPct": 51
    },
    "lowlight": {
@@ -2451,8 +2451,8 @@
    "worstDay": {
     "date": "2026-01-01",
     "count": 12,
-    "dailyAvg": 2.1,
-    "xDaily": 5.8
+    "dailyAvg": 2.0,
+    "xDaily": 5.9
    },
    "setsApart": [
     {
@@ -2465,21 +2465,21 @@
     {
      "name": "Loose Dog",
      "quotient": 2.5,
-     "shareZip": 25.9,
-     "shareCity": 10.5,
-     "count": 195
+     "shareZip": 26.1,
+     "shareCity": 10.4,
+     "count": 194
     },
     {
      "name": "Animal Protection",
      "quotient": 2.4,
-     "shareZip": 9.7,
+     "shareZip": 9.8,
      "shareCity": 4.1,
      "count": 73
     },
     {
      "name": "Animal Bite",
      "quotient": 2.3,
-     "shareZip": 6.1,
+     "shareZip": 6.2,
      "shareCity": 2.7,
      "count": 46
     }
@@ -2487,9 +2487,9 @@
    "activity": {
     "peakHour": 18,
     "peakHourLabel": "6pm",
-    "peakDay": "Wed",
-    "weekendPct": 23,
-    "lateNightCount": 184
+    "peakDay": "Thu",
+    "weekendPct": 22,
+    "lateNightCount": 185
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -2497,7 +2497,7 @@
   },
   "78729": {
    "area": "78729",
-   "volume": 683,
+   "volume": 678,
    "rank": 30,
    "zipCount": 62,
    "percentile": 0.48,
@@ -2505,25 +2505,25 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 98,
+     "count": 97,
      "share": 14.3
     },
     {
      "name": "Loose Dog",
-     "count": 82,
-     "share": 12.0
+     "count": 81,
+     "share": 11.9
     },
     {
      "name": "Animal Care",
      "count": 54,
-     "share": 7.9
+     "share": 8.0
     }
    ],
    "response": {
-    "count": 673,
+    "count": 668,
     "medianDays": 0.8,
     "avgDays": 3.5,
-    "p90Days": 8.0,
+    "p90Days": 8.2,
     "sameDayPct": 57
    },
    "lowlight": {
@@ -2553,8 +2553,8 @@
     },
     {
      "name": "Animal Care",
-     "quotient": 2.8,
-     "shareZip": 7.9,
+     "quotient": 2.9,
+     "shareZip": 8.0,
      "shareCity": 2.8,
      "count": 54
     },
@@ -2571,7 +2571,7 @@
     "peakHourLabel": "3pm",
     "peakDay": "Tue",
     "weekendPct": 20,
-    "lateNightCount": 185
+    "lateNightCount": 183
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -2579,7 +2579,7 @@
   },
   "78735": {
    "area": "78735",
-   "volume": 642,
+   "volume": 638,
    "rank": 31,
    "zipCount": 62,
    "percentile": 0.5,
@@ -2587,25 +2587,25 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 86,
-     "share": 13.4
+     "count": 87,
+     "share": 13.6
     },
     {
      "name": "Loose Dog",
-     "count": 68,
-     "share": 10.6
+     "count": 66,
+     "share": 10.3
     },
     {
      "name": "Debris in Street",
-     "count": 52,
-     "share": 8.1
+     "count": 51,
+     "share": 8.0
     }
    ],
    "response": {
-    "count": 631,
+    "count": 627,
     "medianDays": 0.9,
-    "avgDays": 5.9,
-    "p90Days": 10.6,
+    "avgDays": 5.8,
+    "p90Days": 10.7,
     "sameDayPct": 53
    },
    "lowlight": {
@@ -2615,7 +2615,7 @@
    "worstDay": {
     "date": "2026-02-12",
     "count": 10,
-    "dailyAvg": 1.8,
+    "dailyAvg": 1.7,
     "xDaily": 5.7
    },
    "setsApart": [
@@ -2643,7 +2643,7 @@
     {
      "name": "Animal Bite",
      "quotient": 2.2,
-     "shareZip": 5.9,
+     "shareZip": 6.0,
      "shareCity": 2.7,
      "count": 38
     }
@@ -2653,15 +2653,15 @@
     "peakHourLabel": "5pm",
     "peakDay": "Thu",
     "weekendPct": 26,
-    "lateNightCount": 153
+    "lateNightCount": 151
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "78735 (78735): 13% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #31 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78735 (78735): 14% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #31 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78653": {
    "area": "Manor",
-   "volume": 616,
+   "volume": 612,
    "rank": 32,
    "zipCount": 62,
    "percentile": 0.52,
@@ -2670,12 +2670,12 @@
     {
      "name": "Parking Violation",
      "count": 291,
-     "share": 47.2
+     "share": 47.5
     },
     {
      "name": "Loose Dog",
-     "count": 160,
-     "share": 26.0
+     "count": 156,
+     "share": 25.5
     },
     {
      "name": "Animal Protection",
@@ -2684,9 +2684,9 @@
     }
    ],
    "response": {
-    "count": 609,
+    "count": 605,
     "medianDays": 0.5,
-    "avgDays": 2.4,
+    "avgDays": 2.2,
     "p90Days": 4.0,
     "sameDayPct": 65
    },
@@ -2698,7 +2698,7 @@
     "date": "2026-06-02",
     "count": 9,
     "dailyAvg": 1.7,
-    "xDaily": 5.3
+    "xDaily": 5.4
    },
    "setsApart": [
     {
@@ -2710,10 +2710,10 @@
     },
     {
      "name": "Loose Dog",
-     "quotient": 2.5,
-     "shareZip": 26.0,
-     "shareCity": 10.5,
-     "count": 160
+     "quotient": 2.4,
+     "shareZip": 25.5,
+     "shareCity": 10.4,
+     "count": 156
     },
     {
      "name": "Loose Animal",
@@ -2725,7 +2725,7 @@
     {
      "name": "Animal Bite",
      "quotient": 1.7,
-     "shareZip": 4.5,
+     "shareZip": 4.6,
      "shareCity": 2.7,
      "count": 28
     }
@@ -2735,15 +2735,15 @@
     "peakHourLabel": "12pm",
     "peakDay": "Thu",
     "weekendPct": 26,
-    "lateNightCount": 161
+    "lateNightCount": 159
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "Manor (78653): 47% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #32 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "Manor (78653): 48% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #32 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78717": {
    "area": "78717",
-   "volume": 426,
+   "volume": 425,
    "rank": 33,
    "zipCount": 62,
    "percentile": 0.53,
@@ -2756,8 +2756,8 @@
     },
     {
      "name": "Dead Animal",
-     "count": 62,
-     "share": 14.6
+     "count": 61,
+     "share": 14.4
     },
     {
      "name": "Loose Animal",
@@ -2766,7 +2766,7 @@
     }
    ],
    "response": {
-    "count": 422,
+    "count": 421,
     "medianDays": 0.6,
     "avgDays": 3.2,
     "p90Days": 5.3,
@@ -2807,9 +2807,9 @@
     {
      "name": "Dead Animal",
      "quotient": 2.5,
-     "shareZip": 14.6,
-     "shareCity": 5.8,
-     "count": 62
+     "shareZip": 14.4,
+     "shareCity": 5.7,
+     "count": 61
     }
    ],
    "activity": {
@@ -2817,7 +2817,7 @@
     "peakHourLabel": "3pm",
     "peakDay": "Mon",
     "weekendPct": 21,
-    "lateNightCount": 109
+    "lateNightCount": 108
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -2825,7 +2825,7 @@
   },
   "78725": {
    "area": "78725",
-   "volume": 353,
+   "volume": 351,
    "rank": 34,
    "zipCount": 62,
    "percentile": 0.55,
@@ -2833,8 +2833,8 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 126,
-     "share": 35.7
+     "count": 125,
+     "share": 35.6
     },
     {
      "name": "Parking Violation",
@@ -2844,11 +2844,11 @@
     {
      "name": "Animal Protection",
      "count": 28,
-     "share": 7.9
+     "share": 8.0
     }
    ],
    "response": {
-    "count": 349,
+    "count": 347,
     "medianDays": 1.0,
     "avgDays": 6.5,
     "p90Days": 15.0,
@@ -2862,34 +2862,34 @@
     "date": "2026-03-19",
     "count": 7,
     "dailyAvg": 1.0,
-    "xDaily": 7.2
+    "xDaily": 7.3
    },
    "setsApart": [
     {
      "name": "Loose Animal",
      "quotient": 13.4,
-     "shareZip": 7.6,
+     "shareZip": 7.7,
      "shareCity": 0.6,
      "count": 27
     },
     {
      "name": "Loose Dog",
      "quotient": 3.4,
-     "shareZip": 35.7,
-     "shareCity": 10.5,
-     "count": 126
+     "shareZip": 35.6,
+     "shareCity": 10.4,
+     "count": 125
     },
     {
      "name": "Vicious Dog",
-     "quotient": 3.3,
+     "quotient": 3.4,
      "shareZip": 3.7,
      "shareCity": 1.1,
      "count": 13
     },
     {
      "name": "Animal Bite",
-     "quotient": 2.8,
-     "shareZip": 7.6,
+     "quotient": 2.9,
+     "shareZip": 7.7,
      "shareCity": 2.7,
      "count": 27
     }
@@ -2899,7 +2899,7 @@
     "peakHourLabel": "3pm",
     "peakDay": "Thu",
     "weekendPct": 23,
-    "lateNightCount": 88
+    "lateNightCount": 87
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "the wildlife is undefeated",
@@ -2907,30 +2907,30 @@
   },
   "78739": {
    "area": "78739",
-   "volume": 295,
+   "volume": 291,
    "rank": 35,
    "zipCount": 62,
    "percentile": 0.56,
    "topLabel": "Middle",
    "topIssues": [
     {
-     "name": "Dead Animal",
-     "count": 34,
-     "share": 11.5
-    },
-    {
      "name": "Parking Violation",
      "count": 32,
-     "share": 10.8
+     "share": 11.0
+    },
+    {
+     "name": "Dead Animal",
+     "count": 32,
+     "share": 11.0
     },
     {
      "name": "Animal Protection",
      "count": 23,
-     "share": 7.8
+     "share": 7.9
     }
    ],
    "response": {
-    "count": 279,
+    "count": 275,
     "medianDays": 0.9,
     "avgDays": 3.5,
     "p90Days": 6.1,
@@ -2944,19 +2944,19 @@
     "date": "2026-01-01",
     "count": 9,
     "dailyAvg": 0.8,
-    "xDaily": 11.1
+    "xDaily": 11.3
    },
    "setsApart": [
     {
      "name": "Traffic Signal",
-     "quotient": 8.5,
-     "shareZip": 7.5,
+     "quotient": 8.6,
+     "shareZip": 7.6,
      "shareCity": 0.9,
      "count": 22
     },
     {
      "name": "Park Playgrounds",
-     "quotient": 3.6,
+     "quotient": 3.7,
      "shareZip": 3.1,
      "shareCity": 0.8,
      "count": 9
@@ -2964,16 +2964,16 @@
     {
      "name": "Bicycle Issue",
      "quotient": 3.6,
-     "shareZip": 2.0,
+     "shareZip": 2.1,
      "shareCity": 0.6,
      "count": 6
     },
     {
      "name": "Wildlife",
-     "quotient": 3.2,
-     "shareZip": 5.1,
+     "quotient": 3.1,
+     "shareZip": 4.8,
      "shareCity": 1.6,
-     "count": 15
+     "count": 14
     }
    ],
    "activity": {
@@ -2981,15 +2981,15 @@
     "peakHourLabel": "3pm",
     "peakDay": "Wed",
     "weekendPct": 18,
-    "lateNightCount": 67
+    "lateNightCount": 65
    },
    "archetype": "SELECTIVE REPORTER",
-   "punchline": "the wildlife is undefeated",
-   "shareText": "78739 (78739): 12% of 311 complaints were about Dead Animal \u2014 the wildlife is undefeated Ranked #35 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "punchline": "finding parking is a blood sport",
+   "shareText": "78739 (78739): 11% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #35 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78736": {
    "area": "78736",
-   "volume": 248,
+   "volume": 246,
    "rank": 36,
    "zipCount": 62,
    "percentile": 0.58,
@@ -2998,12 +2998,12 @@
     {
      "name": "Parking Violation",
      "count": 45,
-     "share": 18.1
+     "share": 18.3
     },
     {
      "name": "Animal Bite",
-     "count": 28,
-     "share": 11.3
+     "count": 26,
+     "share": 10.6
     },
     {
      "name": "Loose Dog",
@@ -3012,36 +3012,43 @@
     }
    ],
    "response": {
-    "count": 240,
+    "count": 238,
     "medianDays": 0.8,
-    "avgDays": 4.9,
-    "p90Days": 10.7,
+    "avgDays": 4.7,
+    "p90Days": 9.9,
     "sameDayPct": 59
    },
    "lowlight": {
     "name": "Animal Bite",
-    "medianDays": 7.2
+    "medianDays": 6.9
    },
    "worstDay": {
     "date": "2026-06-08",
     "count": 6,
     "dailyAvg": 0.7,
-    "xDaily": 8.8
+    "xDaily": 8.9
    },
    "setsApart": [
     {
      "name": "Animal Bite",
-     "quotient": 4.2,
-     "shareZip": 11.3,
+     "quotient": 3.9,
+     "shareZip": 10.6,
      "shareCity": 2.7,
-     "count": 28
+     "count": 26
     },
     {
      "name": "Wildlife",
      "quotient": 3.1,
-     "shareZip": 4.8,
+     "shareZip": 4.9,
      "shareCity": 1.6,
      "count": 12
+    },
+    {
+     "name": "Channels/Creeks/Drainage",
+     "quotient": 2.7,
+     "shareZip": 6.5,
+     "shareCity": 2.4,
+     "count": 16
     },
     {
      "name": "Fireworks",
@@ -3049,21 +3056,14 @@
      "shareZip": 2.8,
      "shareCity": 1.1,
      "count": 7
-    },
-    {
-     "name": "Water Conservation Violation",
-     "quotient": 2.7,
-     "shareZip": 3.6,
-     "shareCity": 1.3,
-     "count": 9
     }
    ],
    "activity": {
-    "peakHour": 18,
-    "peakHourLabel": "6pm",
+    "peakHour": 17,
+    "peakHourLabel": "5pm",
     "peakDay": "Tue",
     "weekendPct": 22,
-    "lateNightCount": 54
+    "lateNightCount": 53
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
@@ -3071,7 +3071,7 @@
   },
   "78726": {
    "area": "78726",
-   "volume": 225,
+   "volume": 223,
    "rank": 37,
    "zipCount": 62,
    "percentile": 0.6,
@@ -3079,26 +3079,26 @@
    "topIssues": [
     {
      "name": "Parking Violation",
-     "count": 54,
-     "share": 24.0
+     "count": 55,
+     "share": 24.7
     },
     {
      "name": "Animal Care",
      "count": 21,
-     "share": 9.3
+     "share": 9.4
     },
     {
      "name": "Dead Animal",
      "count": 20,
-     "share": 8.9
+     "share": 9.0
     }
    ],
    "response": {
-    "count": 223,
+    "count": 221,
     "medianDays": 0.8,
-    "avgDays": 3.6,
-    "p90Days": 7.9,
-    "sameDayPct": 58
+    "avgDays": 3.5,
+    "p90Days": 7.4,
+    "sameDayPct": 59
    },
    "lowlight": {
     "name": "Animal Bite",
@@ -3108,13 +3108,13 @@
     "date": "2026-01-01",
     "count": 6,
     "dailyAvg": 0.6,
-    "xDaily": 9.7
+    "xDaily": 9.8
    },
    "setsApart": [
     {
      "name": "Animal Care",
-     "quotient": 3.3,
-     "shareZip": 9.3,
+     "quotient": 3.4,
+     "shareZip": 9.4,
      "shareCity": 2.8,
      "count": 21
     },
@@ -3134,8 +3134,8 @@
     },
     {
      "name": "Animal Protection",
-     "quotient": 1.9,
-     "shareZip": 8.0,
+     "quotient": 2.0,
+     "shareZip": 8.1,
      "shareCity": 4.1,
      "count": 18
     }
@@ -3143,17 +3143,17 @@
    "activity": {
     "peakHour": 18,
     "peakHourLabel": "6pm",
-    "peakDay": "Fri",
+    "peakDay": "Mon",
     "weekendPct": 22,
-    "lateNightCount": 61
+    "lateNightCount": 62
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "78726 (78726): 24% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #37 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78726 (78726): 25% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #37 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78728": {
    "area": "78728",
-   "volume": 202,
+   "volume": 201,
    "rank": 38,
    "zipCount": 62,
    "percentile": 0.61,
@@ -3161,13 +3161,13 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 81,
-     "share": 40.1
+     "count": 80,
+     "share": 39.8
     },
     {
      "name": "Animal Protection",
      "count": 32,
-     "share": 15.8
+     "share": 15.9
     },
     {
      "name": "Animal Bite",
@@ -3176,8 +3176,8 @@
     }
    ],
    "response": {
-    "count": 199,
-    "medianDays": 1.2,
+    "count": 198,
+    "medianDays": 1.1,
     "avgDays": 4.9,
     "p90Days": 11.4,
     "sameDayPct": 35
@@ -3190,13 +3190,13 @@
     "date": "2026-02-13",
     "count": 5,
     "dailyAvg": 0.6,
-    "xDaily": 9.0
+    "xDaily": 9.1
    },
    "setsApart": [
     {
      "name": "Wildlife",
      "quotient": 5.7,
-     "shareZip": 8.9,
+     "shareZip": 9.0,
      "shareCity": 1.6,
      "count": 18
     },
@@ -3208,18 +3208,18 @@
      "count": 5
     },
     {
-     "name": "Loose Dog",
-     "quotient": 3.8,
-     "shareZip": 40.1,
-     "shareCity": 10.5,
-     "count": 81
-    },
-    {
      "name": "Animal Bite",
-     "quotient": 3.8,
+     "quotient": 3.9,
      "shareZip": 10.4,
      "shareCity": 2.7,
      "count": 21
+    },
+    {
+     "name": "Animal Protection",
+     "quotient": 3.9,
+     "shareZip": 15.9,
+     "shareCity": 4.1,
+     "count": 32
     }
    ],
    "activity": {
@@ -3235,7 +3235,7 @@
   },
   "78730": {
    "area": "78730",
-   "volume": 184,
+   "volume": 183,
    "rank": 39,
    "zipCount": 62,
    "percentile": 0.63,
@@ -3258,9 +3258,9 @@
     }
    ],
    "response": {
-    "count": 182,
+    "count": 181,
     "medianDays": 0.9,
-    "avgDays": 6.5,
+    "avgDays": 6.4,
     "p90Days": 19.9,
     "sameDayPct": 53
    },
@@ -3272,7 +3272,7 @@
     "date": "2026-11-05",
     "count": 17,
     "dailyAvg": 0.5,
-    "xDaily": 33.7
+    "xDaily": 33.9
    },
    "setsApart": [
     {
@@ -3284,15 +3284,15 @@
     },
     {
      "name": "Park Electrical",
-     "quotient": 10.0,
-     "shareZip": 6.0,
+     "quotient": 9.2,
+     "shareZip": 5.5,
      "shareCity": 0.6,
-     "count": 11
+     "count": 10
     },
     {
      "name": "Coyote Sighting",
      "quotient": 7.6,
-     "shareZip": 4.3,
+     "shareZip": 4.4,
      "shareCity": 0.6,
      "count": 8
     },
@@ -3317,7 +3317,7 @@
   },
   "78719": {
    "area": "78719",
-   "volume": 109,
+   "volume": 107,
    "rank": 40,
    "zipCount": 62,
    "percentile": 0.65,
@@ -3325,26 +3325,26 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 44,
-     "share": 40.4
+     "count": 42,
+     "share": 39.3
     },
     {
      "name": "Parking Violation",
      "count": 11,
-     "share": 10.1
+     "share": 10.3
     },
     {
      "name": "Animal Protection",
      "count": 9,
-     "share": 8.3
+     "share": 8.4
     }
    ],
    "response": {
-    "count": 107,
-    "medianDays": 1.1,
+    "count": 105,
+    "medianDays": 1.0,
     "avgDays": 4.8,
     "p90Days": 8.0,
-    "sameDayPct": 40
+    "sameDayPct": 41
    },
    "lowlight": {
     "name": "Vicious Dog",
@@ -3354,34 +3354,34 @@
     "date": "2026-11-18",
     "count": 3,
     "dailyAvg": 0.3,
-    "xDaily": 10.0
+    "xDaily": 10.2
    },
    "setsApart": [
     {
      "name": "Traffic Signal",
      "quotient": 5.3,
-     "shareZip": 4.6,
+     "shareZip": 4.7,
      "shareCity": 0.9,
      "count": 5
     },
     {
      "name": "Vicious Dog",
-     "quotient": 4.2,
-     "shareZip": 4.6,
+     "quotient": 4.3,
+     "shareZip": 4.7,
      "shareCity": 1.1,
      "count": 5
     },
     {
      "name": "Loose Dog",
      "quotient": 3.8,
-     "shareZip": 40.4,
-     "shareCity": 10.5,
-     "count": 44
+     "shareZip": 39.3,
+     "shareCity": 10.4,
+     "count": 42
     },
     {
      "name": "Animal Protection",
      "quotient": 2.0,
-     "shareZip": 8.3,
+     "shareZip": 8.4,
      "shareCity": 4.1,
      "count": 9
     }
@@ -3391,15 +3391,15 @@
     "peakHourLabel": "8pm",
     "peakDay": "Mon",
     "weekendPct": 20,
-    "lateNightCount": 30
+    "lateNightCount": 28
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "the wildlife is undefeated",
-   "shareText": "78719 (78719): 40% of 311 complaints were about Loose Dog \u2014 the wildlife is undefeated Ranked #40 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78719 (78719): 39% of 311 complaints were about Loose Dog \u2014 the wildlife is undefeated Ranked #40 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78652": {
    "area": "78652",
-   "volume": 106,
+   "volume": 103,
    "rank": 41,
    "zipCount": 62,
    "percentile": 0.66,
@@ -3407,26 +3407,26 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 25,
-     "share": 23.6
+     "count": 24,
+     "share": 23.3
     },
     {
      "name": "Animal Protection",
      "count": 12,
-     "share": 11.3
+     "share": 11.7
     },
     {
      "name": "Animal Bite",
      "count": 11,
-     "share": 10.4
+     "share": 10.7
     }
    ],
    "response": {
-    "count": 104,
-    "medianDays": 1.7,
-    "avgDays": 6.4,
+    "count": 101,
+    "medianDays": 1.6,
+    "avgDays": 6.5,
     "p90Days": 19.5,
-    "sameDayPct": 38
+    "sameDayPct": 39
    },
    "lowlight": {
     "name": "Animal Bite",
@@ -3436,34 +3436,34 @@
     "date": "2026-02-13",
     "count": 3,
     "dailyAvg": 0.3,
-    "xDaily": 10.3
+    "xDaily": 10.6
    },
    "setsApart": [
     {
      "name": "Vicious Dog",
-     "quotient": 5.1,
-     "shareZip": 5.7,
+     "quotient": 4.4,
+     "shareZip": 4.9,
      "shareCity": 1.1,
-     "count": 6
+     "count": 5
     },
     {
      "name": "Water Conservation Violation",
-     "quotient": 4.2,
-     "shareZip": 5.7,
+     "quotient": 4.4,
+     "shareZip": 5.8,
      "shareCity": 1.3,
      "count": 6
     },
     {
      "name": "Animal Bite",
-     "quotient": 3.8,
-     "shareZip": 10.4,
+     "quotient": 4.0,
+     "shareZip": 10.7,
      "shareCity": 2.7,
      "count": 11
     },
     {
      "name": "Wildlife",
-     "quotient": 3.0,
-     "shareZip": 4.7,
+     "quotient": 3.1,
+     "shareZip": 4.9,
      "shareCity": 1.6,
      "count": 5
     }
@@ -3472,12 +3472,12 @@
     "peakHour": 18,
     "peakHourLabel": "6pm",
     "peakDay": "Thu",
-    "weekendPct": 23,
-    "lateNightCount": 23
+    "weekendPct": 21,
+    "lateNightCount": 22
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "the wildlife is undefeated",
-   "shareText": "78652 (78652): 24% of 311 complaints were about Loose Dog \u2014 the wildlife is undefeated Ranked #41 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78652 (78652): 23% of 311 complaints were about Loose Dog \u2014 the wildlife is undefeated Ranked #41 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78737": {
    "area": "78737",
@@ -3523,7 +3523,7 @@
    "setsApart": [
     {
      "name": "Park Playgrounds",
-     "quotient": 15.5,
+     "quotient": 15.6,
      "shareZip": 13.0,
      "shareCity": 0.8,
      "count": 12
@@ -3563,7 +3563,7 @@
   },
   "78742": {
    "area": "78742",
-   "volume": 84,
+   "volume": 81,
    "rank": 43,
    "zipCount": 62,
    "percentile": 0.69,
@@ -3571,24 +3571,24 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 28,
+     "count": 27,
      "share": 33.3
     },
     {
      "name": "Animal Care",
      "count": 11,
-     "share": 13.1
+     "share": 13.6
     },
     {
      "name": "Animal Protection",
      "count": 8,
-     "share": 9.5
+     "share": 9.9
     }
    ],
    "response": {
-    "count": 82,
+    "count": 79,
     "medianDays": 1.1,
-    "avgDays": 6.2,
+    "avgDays": 6.3,
     "p90Days": 15.1,
     "sameDayPct": 43
    },
@@ -3600,13 +3600,13 @@
     "date": "2026-03-05",
     "count": 3,
     "dailyAvg": 0.2,
-    "xDaily": 13.0
+    "xDaily": 13.5
    },
    "setsApart": [
     {
      "name": "Animal Care",
-     "quotient": 4.7,
-     "shareZip": 13.1,
+     "quotient": 4.9,
+     "shareZip": 13.6,
      "shareCity": 2.8,
      "count": 11
     },
@@ -3614,20 +3614,20 @@
      "name": "Loose Dog",
      "quotient": 3.2,
      "shareZip": 33.3,
-     "shareCity": 10.5,
-     "count": 28
+     "shareCity": 10.4,
+     "count": 27
     },
     {
      "name": "Animal Protection",
-     "quotient": 2.3,
-     "shareZip": 9.5,
+     "quotient": 2.4,
+     "shareZip": 9.9,
      "shareCity": 4.1,
      "count": 8
     },
     {
      "name": "Animal Bite",
-     "quotient": 2.2,
-     "shareZip": 6.0,
+     "quotient": 2.3,
+     "shareZip": 6.2,
      "shareCity": 2.7,
      "count": 5
     }
@@ -3636,8 +3636,8 @@
     "peakHour": 16,
     "peakHourLabel": "4pm",
     "peakDay": "Thu",
-    "weekendPct": 20,
-    "lateNightCount": 16
+    "weekendPct": 21,
+    "lateNightCount": 15
    },
    "archetype": "SELECTIVE REPORTER",
    "punchline": "the wildlife is undefeated",
@@ -3687,7 +3687,7 @@
    "setsApart": [
     {
      "name": "Injured / Sick Animal",
-     "quotient": 15.8,
+     "quotient": 15.6,
      "shareZip": 6.5,
      "shareCity": 0.4,
      "count": 5
@@ -3703,7 +3703,7 @@
      "name": "Loose Dog",
      "quotient": 4.1,
      "shareZip": 42.9,
-     "shareCity": 10.5,
+     "shareCity": 10.4,
      "count": 33
     },
     {
@@ -3769,7 +3769,7 @@
    "setsApart": [
     {
      "name": "Animal Bite",
-     "quotient": 11.4,
+     "quotient": 11.5,
      "shareZip": 31.1,
      "shareCity": 2.7,
      "count": 23
@@ -3783,16 +3783,16 @@
     },
     {
      "name": "Wildlife",
-     "quotient": 5.1,
+     "quotient": 5.2,
      "shareZip": 8.1,
      "shareCity": 1.6,
      "count": 6
     },
     {
      "name": "Loose Dog",
-     "quotient": 2.4,
+     "quotient": 2.5,
      "shareZip": 25.7,
-     "shareCity": 10.5,
+     "shareCity": 10.4,
      "count": 19
     }
    ],
@@ -3851,7 +3851,7 @@
    "setsApart": [
     {
      "name": "Vicious Dog",
-     "quotient": 8.1,
+     "quotient": 8.2,
      "shareZip": 9.0,
      "shareCity": 1.1,
      "count": 6
@@ -3874,7 +3874,7 @@
      "name": "Loose Dog",
      "quotient": 4.0,
      "shareZip": 41.8,
-     "shareCity": 10.5,
+     "shareCity": 10.4,
      "count": 28
     }
    ],
@@ -3940,7 +3940,7 @@
     },
     {
      "name": "Animal Bite",
-     "quotient": 4.0,
+     "quotient": 4.1,
      "shareZip": 10.9,
      "shareCity": 2.7,
      "count": 7
@@ -3956,7 +3956,7 @@
      "name": "Loose Dog",
      "quotient": 2.5,
      "shareZip": 26.6,
-     "shareCity": 10.5,
+     "shareCity": 10.4,
      "count": 17
     }
    ],
@@ -3973,7 +3973,7 @@
   },
   "78732": {
    "area": "78732",
-   "volume": 64,
+   "volume": 63,
    "rank": 48,
    "zipCount": 62,
    "percentile": 0.77,
@@ -3981,63 +3981,63 @@
    "topIssues": [
     {
      "name": "Animal Bite",
-     "count": 14,
-     "share": 21.9
+     "count": 13,
+     "share": 20.6
     },
     {
      "name": "Loose Dog",
      "count": 11,
-     "share": 17.2
+     "share": 17.5
     },
     {
      "name": "Coyote Sighting",
      "count": 10,
-     "share": 15.6
+     "share": 15.9
     }
    ],
    "response": {
-    "count": 63,
-    "medianDays": 2.0,
-    "avgDays": 6.3,
-    "p90Days": 15.5,
-    "sameDayPct": 38
+    "count": 62,
+    "medianDays": 1.9,
+    "avgDays": 6.2,
+    "p90Days": 14.3,
+    "sameDayPct": 39
    },
    "lowlight": {
     "name": "Animal Bite",
-    "medianDays": 12.5
+    "medianDays": 12.1
    },
    "worstDay": {
     "date": "2026-02-04",
     "count": 2,
     "dailyAvg": 0.2,
-    "xDaily": 11.4
+    "xDaily": 11.6
    },
    "setsApart": [
     {
      "name": "Coyote Sighting",
-     "quotient": 27.3,
-     "shareZip": 15.6,
+     "quotient": 27.7,
+     "shareZip": 15.9,
      "shareCity": 0.6,
      "count": 10
     },
     {
      "name": "Wildlife",
-     "quotient": 8.9,
-     "shareZip": 14.1,
+     "quotient": 9.1,
+     "shareZip": 14.3,
      "shareCity": 1.6,
      "count": 9
     },
     {
      "name": "Animal Bite",
-     "quotient": 8.1,
-     "shareZip": 21.9,
+     "quotient": 7.7,
+     "shareZip": 20.6,
      "shareCity": 2.7,
-     "count": 14
+     "count": 13
     },
     {
      "name": "Animal Protection",
-     "quotient": 3.4,
-     "shareZip": 14.1,
+     "quotient": 3.5,
+     "shareZip": 14.3,
      "shareCity": 4.1,
      "count": 9
     }
@@ -4046,12 +4046,12 @@
     "peakHour": 18,
     "peakHourLabel": "6pm",
     "peakDay": "Thu",
-    "weekendPct": 14,
+    "weekendPct": 13,
     "lateNightCount": 14
    },
    "archetype": "OBSERVER",
    "punchline": "the city's small print gets written daily",
-   "shareText": "78732 (78732): 22% of 311 complaints were about Animal Bite \u2014 the city's small print gets written daily Ranked #48 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78732 (78732): 21% of 311 complaints were about Animal Bite \u2014 the city's small print gets written daily Ranked #48 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78621": {
    "area": "78621",
@@ -4089,7 +4089,7 @@
     "medianDays": 6.9
    },
    "worstDay": {
-    "date": "2026-02-13",
+    "date": "2026-05-12",
     "count": 3,
     "dailyAvg": 0.2,
     "xDaily": 19.2
@@ -4106,7 +4106,7 @@
      "name": "Loose Dog",
      "quotient": 5.7,
      "shareZip": 59.6,
-     "shareCity": 10.5,
+     "shareCity": 10.4,
      "count": 34
     },
     {
@@ -4130,7 +4130,7 @@
   },
   "78641": {
    "area": "78641",
-   "volume": 53,
+   "volume": 51,
    "rank": 50,
    "zipCount": 62,
    "percentile": 0.81,
@@ -4138,65 +4138,65 @@
    "topIssues": [
     {
      "name": "Loose Dog",
-     "count": 23,
-     "share": 43.4
+     "count": 22,
+     "share": 43.1
     },
     {
      "name": "Animal Protection",
-     "count": 19,
-     "share": 35.8
+     "count": 18,
+     "share": 35.3
     },
     {
      "name": "Animal Bite",
      "count": 5,
-     "share": 9.4
+     "share": 9.8
     }
    ],
    "response": {
-    "count": 53,
-    "medianDays": 2.2,
-    "avgDays": 6.6,
+    "count": 51,
+    "medianDays": 1.9,
+    "avgDays": 6.5,
     "p90Days": 11.5,
-    "sameDayPct": 23
+    "sameDayPct": 24
    },
    "lowlight": {
     "name": "Animal Bite",
     "medianDays": 9.1
    },
    "worstDay": {
-    "date": "2025-11-26",
+    "date": "2026-05-15",
     "count": 2,
     "dailyAvg": 0.1,
-    "xDaily": 13.8
+    "xDaily": 14.3
    },
    "setsApart": [
     {
      "name": "Animal Protection",
-     "quotient": 8.7,
-     "shareZip": 35.8,
+     "quotient": 8.6,
+     "shareZip": 35.3,
      "shareCity": 4.1,
-     "count": 19
+     "count": 18
     },
     {
      "name": "Loose Dog",
      "quotient": 4.1,
-     "shareZip": 43.4,
-     "shareCity": 10.5,
-     "count": 23
+     "shareZip": 43.1,
+     "shareCity": 10.4,
+     "count": 22
     },
     {
      "name": "Animal Bite",
-     "quotient": 3.5,
-     "shareZip": 9.4,
+     "quotient": 3.6,
+     "shareZip": 9.8,
      "shareCity": 2.7,
      "count": 5
     }
    ],
    "activity": {
-    "peakHour": 18,
-    "peakHourLabel": "6pm",
+    "peakHour": 20,
+    "peakHourLabel": "8pm",
     "peakDay": "Tue",
-    "weekendPct": 17,
+    "weekendPct": 18,
     "lateNightCount": 11
    },
    "archetype": "OBSERVER",
@@ -4205,7 +4205,7 @@
   },
   "78712": {
    "area": "78712",
-   "volume": 47,
+   "volume": 46,
    "rank": 51,
    "zipCount": 62,
    "percentile": 0.82,
@@ -4214,23 +4214,23 @@
     {
      "name": "Parking Violation",
      "count": 21,
-     "share": 44.7
+     "share": 45.7
     },
     {
      "name": "Wildlife",
      "count": 4,
-     "share": 8.5
+     "share": 8.7
     },
     {
      "name": "Traffic Signal",
      "count": 4,
-     "share": 8.5
+     "share": 8.7
     }
    ],
    "response": {
-    "count": 47,
+    "count": 46,
     "medianDays": 0.1,
-    "avgDays": 3.9,
+    "avgDays": 4.0,
     "p90Days": 0.9,
     "sameDayPct": 91
    },
@@ -4242,23 +4242,23 @@
     "date": "2026-11-05",
     "count": 3,
     "dailyAvg": 0.1,
-    "xDaily": 23.3
+    "xDaily": 23.8
    },
    "setsApart": [],
    "activity": {
     "peakHour": 0,
     "peakHourLabel": "12am",
     "peakDay": "Wed",
-    "weekendPct": 34,
-    "lateNightCount": 14
+    "weekendPct": 33,
+    "lateNightCount": 13
    },
    "archetype": "OBSERVER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "78712 (78712): 45% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #51 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78712 (78712): 46% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #51 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78613": {
    "area": "78613",
-   "volume": 41,
+   "volume": 40,
    "rank": 52,
    "zipCount": 62,
    "percentile": 0.84,
@@ -4267,41 +4267,41 @@
     {
      "name": "Parking Violation",
      "count": 10,
-     "share": 24.4
+     "share": 25.0
     },
     {
      "name": "Animal Care",
      "count": 5,
-     "share": 12.2
+     "share": 12.5
     },
     {
      "name": "Animal Bite",
-     "count": 4,
-     "share": 9.8
+     "count": 3,
+     "share": 7.5
     }
    ],
    "response": {
-    "count": 38,
-    "medianDays": 0.6,
-    "avgDays": 3.8,
-    "p90Days": 11.0,
-    "sameDayPct": 58
+    "count": 37,
+    "medianDays": 0.5,
+    "avgDays": 2.8,
+    "p90Days": 9.0,
+    "sameDayPct": 59
    },
    "lowlight": {
     "name": "Animal Bite",
-    "medianDays": 9.8
+    "medianDays": 8.5
    },
    "worstDay": {
     "date": "2026-11-20",
     "count": 3,
     "dailyAvg": 0.1,
-    "xDaily": 26.7
+    "xDaily": 27.4
    },
    "setsApart": [
     {
      "name": "Animal Care",
-     "quotient": 4.4,
-     "shareZip": 12.2,
+     "quotient": 4.5,
+     "shareZip": 12.5,
      "shareCity": 2.8,
      "count": 5
     }
@@ -4310,12 +4310,12 @@
     "peakHour": 19,
     "peakHourLabel": "7pm",
     "peakDay": "Fri",
-    "weekendPct": 32,
-    "lateNightCount": 12
+    "weekendPct": 30,
+    "lateNightCount": 11
    },
    "archetype": "OBSERVER",
    "punchline": "finding parking is a blood sport",
-   "shareText": "78613 (78613): 24% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #52 of 62 Austin areas by volume. austin311.com/wrapped/"
+   "shareText": "78613 (78613): 25% of 311 complaints were about Parking Violation \u2014 finding parking is a blood sport Ranked #52 of 62 Austin areas by volume. austin311.com/wrapped/"
   },
   "78738": {
    "area": "78738",
@@ -4431,7 +4431,7 @@
      "name": "Loose Dog",
      "quotient": 3.8,
      "shareZip": 40.0,
-     "shareCity": 10.5,
+     "shareCity": 10.4,
      "count": 6
     }
    ],
@@ -4490,9 +4490,9 @@
    "setsApart": [
     {
      "name": "Loose Dog",
-     "quotient": 8.0,
+     "quotient": 8.1,
      "shareZip": 84.6,
-     "shareCity": 10.5,
+     "shareCity": 10.4,
      "count": 11
     }
    ],
@@ -4551,7 +4551,7 @@
    "setsApart": [
     {
      "name": "Animal Bite",
-     "quotient": 16.7,
+     "quotient": 16.9,
      "shareZip": 45.5,
      "shareCity": 2.7,
      "count": 5
